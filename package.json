@@ -1,0 +1,26 @@
+
+{
+  "name": "student-management-system",
+  "version": "1.0.0",
+  "description": "Full Stack Student Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "student-management",
+    "fullstack",
+    "react",
+    "nodejs",
+    "mysql"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.0.0",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.6"
+  }
+}
