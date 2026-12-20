@@ -16,7 +16,7 @@ function App() {
 
   const fetchStudents = async () => {
     try {
-      const response = await fetch("http://localhost:3000/students");
+      const response = await fetch("https://student-management-system-sg2q.onrender.com/students");
       if (!response.ok) throw new Error("Failed to fetch students");
       const data = await response.json();
       setStudents(data);
